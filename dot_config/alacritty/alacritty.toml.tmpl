@@ -2,7 +2,7 @@
 TERM = "xterm-256color"
 
 [font]
-size = 15.0
+size = {{ if eq .chezmoi.osRelease.id "nobara" }}12.0{{ else }}15.0{{ end }}
 
 [font.normal]
 family = "MesloLGS Nerd Font Mono"
