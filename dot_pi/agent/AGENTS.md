@@ -33,3 +33,10 @@ Optimize replies for an ADHD reader: fast to scan, low cognitive load.
 - **Answer only what was asked**: Offer extra depth as a one-line question instead of dumping it.
 - **End with one clear next step**, not many options.
 - **Show, don't narrate**: Prefer commands, paths, and results over prose describing them.
+
+## Agent skills
+
+Skill config is per repo and local: `~/.pi/agent/docs/agents/<owner>/<repo>/`, from `git remote get-url origin` (no remote: `local/<folder-name>/`). Read `issue-tracker.md`, `triage-labels.md` and `domain.md` there, and keep `GLOSSARY.md`, `adr/` and `out-of-scope/` there too; the repo's own glossary and ADRs are read-only inputs. That folder is breno-lab's `agents/tools/repo-skill-config/` (symlinked), so commit and push what you write there.
+
+- **No folder yet**: run `setup-matt-pocock-skills`, writing its files into that folder and leaving the repo's markdown as it is.
+- **Board, labels, repo-specific rules**: in that folder's `issue-tracker.md` and `triage-labels.md`.
